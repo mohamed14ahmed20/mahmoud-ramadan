@@ -159,6 +159,10 @@ ________________________________________
         { id: 7, src: "/_10/mrg-event-2026-1.jpg", alt: "حفل إفطار مجموعة شركات MRG 2026" },
         { id: 8, src: "/_10/mrg-event-2026-2.jpg", alt: "كلمة الأستاذ محمود رمضان في حفل MRG" },
         { id: 9, src: "/_10/mrg-event-2026-3.jpg", alt: "الأستاذ محمود رمضان على منصة MRG" },
+        { id: 10, src: "/_10/book-kalam-mahmoud.jpg", alt: "غلاف كتاب كلام محمود" },
+        { id: 11, src: "/_10/book-maqalat-wa-maqulat.jpg", alt: "غلاف كتاب مقالات ومقولات" },
+        { id: 12, src: "/_10/book-ehna-mesh-hanmoot.jpg", alt: "غلاف كتاب إحنا مش هنموت" },
+        { id: 13, src: "/_10/book-men-ahla-kalam-elbashar.jpg", alt: "غلاف كتاب من أحلى كلام البشر" },
     ],
     programs: [
         {

@@ -98,5 +98,31 @@
             "excerpt": "I wrote my ideas in a very concise manner and compiled them into a small 52-page book titled 'The People Want a New System'.",
             "content": "I wrote my ideas in a very concise manner and compiled them into a small 52-page book titled 'The People Want a New System', registered with the Egyptian Book House under deposit number 3704/2012."
         }
+    },
+    "programs_ui": {
+        "all_books": "All Books",
+        "all_sections": "Articles & Quotes",
+        "articles_only": "Articles",
+        "quotes_only": "Quotes",
+        "search_placeholder": "Search titles and content...",
+        "clear_search": "Clear search",
+        "book_details": "Book Details & Introduction",
+        "hide_details": "Hide Details",
+        "introduction": "Introduction",
+        "about_author": "About the Author",
+        "publication_info": "Publication Details",
+        "read_article": "Read Full Text",
+        "page_label": "p.",
+        "showing": "Showing",
+        "of": "of",
+        "no_results": "No matching articles or quotes found.",
+        "prev": "Previous",
+        "next": "Next",
+        "close": "Close",
+        "copy": "Copy Text",
+        "copied": "Copied",
+        "open_page": "Open Standalone Page",
+        "articles_count": "articles",
+        "quotes_count": "quotes"
     }
 }
